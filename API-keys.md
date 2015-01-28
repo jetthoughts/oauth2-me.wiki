@@ -1,3 +1,3 @@
-Google API key:  oauthtome-jetthoughts-002<br>
-Facebook API key: 1540156899575522<br>
-Twitter API key: cAaUaUzLbgQ8EpH2C9H2o9gl7<br>
+Google API key:  <i>oauthtome-jetthoughts-002</i><br>
+Facebook API key: <i>1540156899575522</i><br>
+Twitter API key: <i>cAaUaUzLbgQ8EpH2C9H2o9gl7</i><br>
